@@ -106,7 +106,7 @@ Designed with a modern, community-driven experience, PetTown helps users connect
 📧 **Email:** afnananikjubo@gmail.com
 
 💼 **LinkedIn:**  
-https://linkedin.com/in/juboraz-afnan-mehmud-a4a922237
+https://linkedin.com/in/juboraz-afnan-mehmud
 
 🐙 **GitHub:**  
 https://github.com/AfnanAnikk
