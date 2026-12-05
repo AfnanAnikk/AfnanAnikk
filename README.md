@@ -51,6 +51,7 @@ Expected Graduation: **2027**
 
 - 4th Runner-Up | **CSE Project Show Spring 2026**
 - Finalist | **BUP Hackathon 2026**
+- Finalist | **NSU NeuraHack Hackathon 2026**
 
 ---
 
